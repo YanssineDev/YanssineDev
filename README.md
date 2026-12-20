@@ -26,4 +26,4 @@ I’m getting familiar with ROS 2 and NVIDIA Isaac Sim. I’d like to use PhysX 
 
 When two explanations sound plausible, I try to find a test we can run together. I like to keep the input, the expected result and what actually happened in one place so a teammate can repeat the test.
 
-[Find me on LinkedIn ↗](https://www.linkedin.com/in/yassine-hadrane-886b943aa/)
+[Find me on LinkedIn ↗](https://www.linkedin.com/in/yassinehadrane/)
